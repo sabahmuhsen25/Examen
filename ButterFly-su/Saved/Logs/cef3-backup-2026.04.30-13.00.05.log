@@ -1,0 +1,10 @@
+[17316:6208:0430/102028.022:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[17316:24120:0430/102028.114:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[17316:6208:0430/102028.179:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[24412:4456:0430/102337.708:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 3
+[24412:4456:0430/102610.754:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 3
+[24412:4456:0430/123536.182:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 3
+[17316:6208:0430/145728.095:ERROR:device_event_log_impl.cc(196)] [14:57:26.165] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Det gick inte att hitta elementet. (0x490)
+[24412:9472:0430/145730.505:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17316:13200:0430/145730.510:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17316:6208:0430/150005.575:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

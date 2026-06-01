@@ -1,0 +1,17 @@
+[98944:87736:0601/172219.828:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[98944:55540:0601/172220.355:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[98944:87736:0601/172220.584:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[57456:52256:0601/172237.302:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-7522C2803164F9D16A483520895D9AE6 will be ignored
+[98944:7152:0601/172238.324:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[98944:87736:0601/172238.584:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[98944:87736:0601/172238.587:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[98944:87736:0601/172238.587:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[98944:87736:0601/172238.587:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[98944:7152:0601/172238.689:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[16596:59644:0601/172242.058:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16596:59644:0601/172243.194:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16596:62812:0601/172243.255:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16596:62812:0601/172243.256:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16596:62812:0601/172243.262:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[26584:81624:0601/172458.180:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-F48AA95E917C6F6E1DBCC29119C3D0B5 will be ignored
+[98944:87736:0601/172622.278:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
